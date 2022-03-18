@@ -1,0 +1,2 @@
+Use: mouseenter mouseleave setTimeout clearTimeout 
+It is flexible.
